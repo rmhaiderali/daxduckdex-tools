@@ -25,7 +25,7 @@ const { file } = await prompts(
     message: "Select search terms file",
     choices: files.map((file) => ({ title: fileToTitle(file), value: file })),
   },
-  { onCancel: () => process.exit() }
+  { onCancel: () => process.exit() },
 )
 
 const { name } = path.parse(file)
@@ -37,6 +37,7 @@ const existingLogosFile = "found-logos/" + name + ".json"
 const searchTerms = parse(fs.readFileSync(searchTermsFile, "utf-8"))
 
 const logos = []
+const logosObject = {}
 
 for (let i = 0; i < searchTerms.length; i++) {
   const searchTerm = searchTerms[i]
@@ -46,11 +47,11 @@ for (let i = 0; i < searchTerms.length; i++) {
       "/" +
       searchTerms.length +
       " for: " +
-      pc.yellow(searchTerm)
+      pc.yellow(searchTerm),
   )
 
   const response = await fetch(
-    "https://duckduckgo.com/?q=" + encodeURIComponent(searchTerm)
+    "https://duckduckgo.com/?q=" + encodeURIComponent(searchTerm),
   )
 
   if (!response.ok) {
@@ -74,23 +75,29 @@ for (let i = 0; i < searchTerms.length; i++) {
 
   if (logo) {
     console.log(
-      pc.green("==>") + " Found logo " + pc.magenta(logo.split("/").pop())
+      pc.green("==>") + " Found logo " + pc.magenta(logo.split("/").pop()),
     )
+
     const fullLogo = "https://duckduckgo.com" + logo
+
     if (!logos.includes(fullLogo)) logos.push(fullLogo)
+    logosObject[searchTerm] = fullLogo
   } else {
     console.log(pc.red("==>") + " No logo found")
   }
 }
 
 if (logos.length) {
-  fs.writeFileSync(logosFile, JSON.stringify(logos, null, 2))
+  fs.writeFileSync(logosFile, JSON.stringify(logosObject, null, 2))
 
   console.log(logos.length + " logos found for search terms\n")
   console.log("Diff:")
 
   const existingLogos = fs.existsSync(existingLogosFile)
-    ? JSON.parse(fs.readFileSync(existingLogosFile, "utf-8"))
+    ? (() => {
+        const objOrArr = JSON.parse(fs.readFileSync(existingLogosFile, "utf-8"))
+        return Array.isArray(objOrArr) ? objOrArr : Object.values(objOrArr)
+      })()
     : []
 
   const diff = diffArrays(existingLogos, logos)

@@ -8,7 +8,10 @@ const files = fs
   .map((dirent) => dirent.name)
 
 const logos = files
-  .map((file) => JSON.parse(fs.readFileSync("found-logos/" + file, "utf-8")))
+  .map((file) => {
+    const objOrArr = JSON.parse(fs.readFileSync("found-logos/" + file, "utf-8"))
+    return Array.isArray(objOrArr) ? objOrArr : Object.values(objOrArr)
+  })
   .flat()
 
 export const foundDucksUrls = Array.from(new Set(logos))

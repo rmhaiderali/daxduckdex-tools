@@ -1,11 +1,11 @@
 // Finds characters from makdulac that are NOT in fandom
 
+process.chdir(import.meta.dirname)
+
 import fs from "fs"
 import { makdulacDucks } from "./utils/makdulac-ducks.js"
 import searchTermsEntries from "./utils/fandom-logos-search-terms.js"
 import { characterCorrections } from "./utils/character-corrections.js"
-
-process.chdir(import.meta.dirname)
 
 const characterCorrectionsSwapped = Object.fromEntries(
   Object.entries(characterCorrections).map(([k, v]) => [v, k]),

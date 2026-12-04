@@ -1,0 +1,240 @@
+[
+  // Serie A
+  "Atalanta", "Lazio", "Fiorentina", "Torino", "Bologna", "Udinese", "Genoa",
+  "Cagliari", "Parma", "Como", "Lecce", "Hellas Verona", "Sassuolo", "Cremonese",
+  "Pisa", "Empoli", "Monza", "Venezia", "Sampdoria", "Palermo",
+
+  // Bundesliga
+  "RB Leipzig", "Bayer Leverkusen", "Eintracht Frankfurt", "VfB Stuttgart",
+  "Werder Bremen", "Union Berlin", "SC Freiburg", "Mainz 05", "VfL Wolfsburg",
+  "TSG Hoffenheim", "FC Augsburg", "Borussia Monchengladbach", "FC St. Pauli",
+  "1. FC Heidenheim", "Hamburger SV", "1. FC Koln", "Schalke 04", "Hertha BSC",
+  "Holstein Kiel", "VfL Bochum",
+
+  // Ligue 1
+  "Olympique Lyonnais", "AS Monaco", "Lille OSC", "OGC Nice", "RC Lens",
+  "Stade Rennais", "FC Nantes", "RC Strasbourg", "Stade de Reims", "Toulouse FC",
+  "Stade Brestois", "Angers SCO", "AJ Auxerre", "Le Havre AC", "FC Lorient",
+  "FC Metz", "Paris FC", "Montpellier HSC", "AS Saint-Etienne",
+
+  // English Championship / League One
+  "Birmingham City", "Blackburn Rovers", "Bristol City", "Charlton Athletic",
+  "Coventry City", "Derby County", "Middlesbrough", "Millwall", "Norwich City",
+  "Oxford United", "Portsmouth", "Preston North End", "Queens Park Rangers",
+  "Sheffield United", "Sheffield Wednesday", "Stoke City", "Swansea City",
+  "West Bromwich Albion", "Luton Town", "Plymouth Argyle", "Cardiff City",
+  "Bolton Wanderers", "Wigan Athletic", "Huddersfield Town", "Blackpool",
+  "Stockport County", "Bradford City", "Lincoln City",
+
+  // La Liga 2 and rest of Europe / Americas
+  "Deportivo La Coruna", "Racing Santander", "Real Zaragoza", "Sporting Gijon",
+  "Granada CF", "Malaga CF", "UD Almeria", "SD Eibar", "SD Huesca",
+  "Benfica", "FC Porto", "Sporting CP", "PSV Eindhoven", "Feyenoord",
+  "Club Brugge", "Anderlecht", "Galatasaray", "Fenerbahce", "Besiktas",
+  "Olympiacos", "Panathinaikos", "Red Bull Salzburg", "Shakhtar Donetsk",
+  "Red Star Belgrade", "Boca Juniors", "River Plate", "Flamengo", "Corinthians",
+  "Palmeiras", "Club America", "Chivas", "Cruz Azul", "AFC Richmond",
+
+  // NWSL / PWHL / CFL
+  "Angel City FC", "Bay FC", "Boston Legacy FC", "Chicago Stars FC",
+  "Denver Summit FC", "Houston Dash", "Kansas City Current", "Gotham FC",
+  "North Carolina Courage", "Orlando Pride", "Portland Thorns FC",
+  "Racing Louisville FC", "San Diego Wave FC", "Seattle Reign FC", "Utah Royals",
+  "Washington Spirit", "Boston Fleet", "Minnesota Frost", "Montreal Victoire",
+  "New York Sirens", "Ottawa Charge", "Toronto Sceptres", "Seattle Torrent",
+  "Vancouver Goldeneyes", "Toronto Argonauts", "BC Lions", "Calgary Stampeders",
+  "Edmonton Elks", "Hamilton Tiger-Cats", "Montreal Alouettes",
+  "Ottawa Redblacks", "Saskatchewan Roughriders", "Winnipeg Blue Bombers",
+  "All Blacks", "Springboks",
+
+  // Holidays, seasonal and astronomical events
+  "Cyber Monday", "Black Friday", "Giving Tuesday", "Advent", "Hanukkah",
+  "Kwanzaa", "Festivus", "Winter Solstice", "Summer Solstice", "Spring Equinox",
+  "Leap Day", "Boxing Day", "New Year's Eve", "Hogmanay", "Burns Night",
+  "Martin Luther King Jr. Day", "Presidents' Day", "International Women's Day",
+  "Holi", "Ramadan", "Eid al-Fitr", "Eid al-Adha", "Passover", "Mother's Day",
+  "Father's Day", "Memorial Day", "Juneteenth", "Canada Day", "Bastille Day",
+  "Labor Day", "Talk Like a Pirate Day", "Guy Fawkes Night", "Day of the Dead",
+  "Remembrance Day", "Veterans Day", "Singles Day", "Movember", "Australia Day",
+  "Towel Day", "Mario Day", "Pokemon Day", "Ada Lovelace Day", "Hacktoberfest",
+  "Advent of Code", "Perseids", "Geminids", "Supermoon", "Blood Moon",
+  "Harvest Moon", "Northern Lights", "Total Solar Eclipse", "Blue Moon",
+
+  // Christmas cast
+  "Dasher", "Dancer", "Prancer", "Vixen", "Comet", "Donner", "Blitzen",
+  "Elf on the Shelf", "Mistletoe", "Christmas Tree", "Candy Cane",
+  "Gingerbread House", "Nativity", "Menorah", "Dreidel", "Yule", "Snow Globe",
+  "Saint Nicholas", "Little Drummer Boy", "Three Wise Men",
+
+  // Sports events
+  "Winter Olympics", "Paralympics", "US Open", "Australian Open", "The Masters",
+  "Ryder Cup", "Kentucky Derby", "Daytona 500", "Boston Marathon",
+  "Paris-Roubaix", "NBA Finals", "NBA All-Star Game", "World Baseball Classic",
+  "UEFA Champions League", "FA Cup", "Ballon d'Or", "Rugby World Cup",
+  "Six Nations", "Cricket World Cup", "The Ashes", "Copa America", "UEFA Euro",
+  "Women's World Cup", "Commonwealth Games", "X Games", "Dakar Rally",
+  "Isle of Man TT", "MotoGP", "NASCAR", "IndyCar", "Ferrari", "McLaren",
+  "Red Bull Racing", "Williams Racing", "Aston Martin F1", "Ayrton Senna",
+
+  // Ducks (the brand mascot is a duck)
+  "Huey", "Dewey", "Louie", "Launchpad McQuack", "Webby Vanderquack",
+  "Gyro Gearloose", "Magica De Spell", "Beagle Boys", "Gladstone Gander",
+  "Ludwig Von Drake", "Della Duck", "Plucky Duck", "Duckman",
+  "Jemima Puddle-Duck", "The Ugly Duckling", "Wood Duck", "Pekin Duck",
+  "Muscovy Duck", "Harlequin Duck", "Ruddy Duck", "Northern Pintail",
+  "Duck Hunt Dog", "Orville the Duck", "Mighty Ducks", "Oregon Ducks",
+
+  // Digimon
+  "Digimon", "Agumon", "Gabumon", "WarGreymon", "MetalGarurumon", "Omnimon",
+  "Gatomon", "Patamon", "Angemon", "Veemon", "Guilmon", "Renamon", "Biyomon",
+  "Palmon", "Tentomon", "Gomamon", "Tai Kamiya", "Matt Ishida", "Myotismon",
+  "Koromon", "Impmon", "Devimon", "Piedmon",
+
+  // Pokemon (untested)
+  "Lugia", "Ho-Oh", "Celebi", "Arcanine", "Ninetales", "Vulpix", "Growlithe",
+  "Machamp", "Alakazam", "Abra", "Haunter", "Onix", "Geodude", "Pidgeot",
+  "Butterfree", "Raichu", "Pichu", "Clefairy", "Wigglytuff", "Zubat", "Oddish",
+  "Diglett", "Ponyta", "Magnemite", "Farfetch'd", "Slowbro", "Chansey",
+  "Kangaskhan", "Scyther", "Eevee Evolutions", "Aerodactyl", "Articuno", "Zapdos",
+  "Moltres", "Dratini", "Cyndaquil", "Totodile", "Typhlosion", "Feraligatr",
+  "Togekiss", "Marill", "Wobbuffet", "Tyranitar", "Raikou", "Entei", "Suicune",
+  "Treecko", "Sceptile", "Blaziken", "Swampert", "Ralts", "Absol", "Salamence",
+  "Metagross", "Latias", "Latios", "Jirachi", "Milotic", "Sableye", "Turtwig",
+  "Chimchar", "Infernape", "Empoleon", "Bidoof", "Luxray", "Riolu", "Gible",
+  "Dialga", "Palkia", "Giratina", "Darkrai", "Arceus", "Snivy", "Tepig",
+  "Oshawott", "Zoroark", "Reshiram", "Zekrom", "Froakie", "Fennekin",
+  "Chespin", "Goodra", "Noivern", "Xerneas", "Yveltal", "Popplio", "Litten",
+  "Decidueye", "Incineroar", "Solgaleo", "Lunala", "Grookey", "Scorbunny",
+  "Sobble", "Cinderace", "Wooloo", "Corviknight", "Dragapult", "Zacian",
+  "Zamazenta", "Meowscarada", "Skeledirge", "Lechonk", "Koraidon", "Miraidon",
+  "Gholdengo", "Misty", "Brock", "James Team Rocket", "Professor Oak",
+  "Gary Oak", "Nurse Joy", "Officer Jenny", "Giovanni", "Cynthia", "Lance",
+  "Dawn", "May", "Serena", "Goh", "Liko", "Roy", "Steven Stone", "Lillie",
+
+  // Mario / Nintendo extras
+  "Toadsworth", "Dry Bones", "Bullet Bill", "Blooper", "Cheep Cheep",
+  "Hammer Bro", "Wiggler", "Larry Koopa", "Lemmy Koopa", "Wendy O. Koopa",
+  "Iggy Koopa", "Morton Koopa", "Roy Koopa", "Ludwig von Koopa", "Monty Mole",
+  "Thwomp", "Boom Boom", "Nabbit", "Professor E. Gadd", "Fawful", "Cackletta",
+  "Dr. Mario", "Mr. Game & Watch", "Little Mac", "R.O.B.", "Ice Climbers",
+  "Wii Fit Trainer", "Pyra", "Mythra", "Min Min", "Shulk", "Melia",
+  "Roy Fire Emblem", "Ike", "Lucina", "Chrom", "Lyn", "Byleth", "Corrin",
+  "Edelgard", "Paula", "Jeff", "Poo", "Giygas", "Porky Minch", "Mr. Saturn",
+  "Lucas", "Claus", "Kumatora", "Captain Olimar", "Dark Samus",
+  "Zero Suit Samus", "Samurai Goroh", "Blood Falcon",
+
+  // Kirby
+  "Bronto Burt", "Waddle Doo", "Whispy Woods", "Kracko", "Dark Meta Knight",
+  "Nightmare", "Gordo", "Scarfy", "Sir Kibble", "Rick Kine Coo", "Chuchu",
+  "Fecto Elfilis", "Chef Kawasaki", "Morpho Knight", "Zan Partizanne",
+  "Claycia", "Mr. Shine and Mr. Bright",
+
+  // Zelda
+  "Cucco", "Triforce", "Master Sword", "Deku Scrub", "Happy Mask Salesman",
+  "Majora's Mask", "Darmani", "Mikau", "Twinrova", "Volvagia", "Demise",
+  "Groose", "Ravio", "Yuga", "Lana", "Tael", "Octorok", "Like Like", "Redead",
+  "Zora", "Goron", "Ruto's Zora Sapphire", "Sheikah Slate",
+
+  // Animal Crossing
+  "Blathers", "Celeste", "Mable", "Sable", "Kapp'n", "Mr. Resetti", "Timmy and Tommy",
+  "Redd", "Gulliver", "Brewster", "Lottie", "Wisp", "Daisy Mae", "Digby",
+  "Orville", "Wilbur", "Pascal", "Saharah", "Katrina", "Flick", "CJ", "Lyle",
+  "Harriet", "Leif", "Cyrus", "Reese", "Marshal", "Judy", "Sherb", "Lolly",
+  "Audie", "Ankha", "Bob Animal Crossing", "Raymond", "Fauna Animal Crossing",
+  "Goldie", "Stitches", "Zucker", "Diva", "Punchy", "Merengue", "Kid Cat",
+  "Dodo Airlines", "Nook Miles",
+
+  // Pikmin / Splatoon
+  "Alph", "Brittany", "Charlie Pikmin", "Red Pikmin", "Blue Pikmin",
+  "Yellow Pikmin", "Purple Pikmin", "White Pikmin", "Rock Pikmin",
+  "Winged Pikmin", "Ice Pikmin", "Oatchi", "Bulborb", "Emperor Bulblax",
+  "Titan Dweevil", "Judd", "Octoling", "Pearl and Marina", "Off the Hook",
+  "Squid Sisters", "Agent 3", "Agent 8", "Cap'n Cuttlefish", "Shiver", "Frye",
+  "Big Man", "Deep Cut", "Crusty Sean", "Sheldon", "Salmonid", "Mr. Grizz",
+  "Smallfry", "Splatfest",
+
+  // Sonic / Sega / Sony / others
+  "Tails", "Vector the Crocodile", "Charmy Bee", "Tikal", "Sticks the Badger",
+  "Chaos Sonic", "Orbot and Cubot", "Mighty the Armadillo", "Fang the Sniper",
+  "Super Sonic", "Alex Kidd", "Ristar", "Ecco the Dolphin", "Opa-Opa",
+  "AiAi Monkey Ball", "Joe Musashi", "Segata Sanshiro", "Akira Yuki",
+  "Aku Aku", "Uka Uka", "Tawna Bandicoot", "N. Gin", "Tiny Tiger",
+  "Dingodile", "Sackboy", "Atreus", "Ellie Williams", "Joel Miller",
+  "Nathan Drake", "Jin Sakai", "Toro Inoue", "Pip-Boy", "Mr. Handy",
+  "Deathclaw", "Super Mutant", "Nuka-Cola", "Codsworth", "Mr. House",
+  "Lucy MacLean", "The Ghoul Fallout", "Brotherhood of Steel", "Radroach",
+
+  // Valve / Blizzard / Blizzard-adjacent
+  "Eli Vance", "Dr. Breen", "Dog Half-Life", "Vortigaunt", "Antlion",
+  "TF2 Scout", "TF2 Soldier", "TF2 Pyro", "TF2 Demoman", "TF2 Heavy",
+  "TF2 Engineer", "TF2 Medic", "TF2 Sniper", "TF2 Spy", "Saxton Hale",
+  "Ellis Left 4 Dead", "Nick Left 4 Dead", "Rochelle", "Coach Left 4 Dead",
+  "Pudge", "Invoker", "Roshan", "Jim Raynor", "Sarah Kerrigan", "Zeratul",
+  "Zergling", "Hydralisk", "Illidan Stormrage", "Arthas Menethil", "Thrall",
+  "Jaina Proudmoore", "Sylvanas Windrunner", "Tyrael", "Lilith Diablo",
+  "Deckard Cain", "Murloc", "Genji", "Hanzo", "Mei", "Zenyatta", "Lucio",
+  "Soldier 76", "Reaper", "Pharah", "Junkrat", "Roadhog", "Bastion",
+  "Torbjorn", "Symmetra", "Ana Amari", "Moira", "Sombra", "Orisa", "Doomfist",
+  "Brigitte", "Wrecking Ball", "Ashe", "Baptiste", "Sigma", "Echo",
+  "Kiriko", "Ramattra", "Juno Overwatch",
+
+  // League / Valorant / Fortnite / Minecraft / indie games
+  "Lux", "Ezreal", "Yasuo", "Yone", "Lee Sin", "Garen", "Darius", "Annie",
+  "Blitzcrank", "Thresh", "Kai'Sa", "Zed", "Akali", "Katarina", "Jhin",
+  "Heimerdinger", "Jayce", "Warwick", "Singed", "Vex", "Briar", "Gwen",
+  "Ziggs", "Fizz", "Lulu", "Poppy", "Veigar", "Amumu", "Soraka", "Silco",
+  "Jett", "Sage Valorant", "Reyna", "Phoenix Valorant", "Omen", "Sova",
+  "Killjoy", "Brimstone", "Viper Valorant", "Raze", "Peely", "Jonesy",
+  "Fishstick", "Meowscles", "Cuddle Team Leader", "Battle Bus", "Loot Llama",
+  "Alex Minecraft", "Ender Dragon", "Iron Golem", "Piglin", "Warden", "Ghast",
+  "Wither", "Blaze", "Allay", "Sniffer", "Chicken Jockey", "Mooshroom",
+  "Crewmate", "Impostor", "Peashooter", "Sunflower", "Crazy Dave", "Wall-nut",
+  "Red Angry Birds", "Om Nom", "Jebediah Kerman", "Wilson Don't Starve",
+  "Slugcat", "Six Little Nightmares", "Beatrix LeBeau", "Octane Rocket League",
+  "GingerBrave", "Meat Boy", "Hog Rider", "P.E.K.K.A", "Mega Knight",
+  "Barbarian King", "Archer Queen", "Junimo", "Krobus", "Abigail Stardew",
+  "Sebastian Stardew", "Emily Stardew", "Haley Stardew", "Penny Stardew",
+  "Shane Stardew", "Linus Stardew", "Guide Terraria", "Eye of Cthulhu",
+  "Moon Lord", "Zote", "Sly Hollow Knight", "Cornifer", "Elderbug", "Sherma",
+  "Lace Silksong", "Shakra", "Asriel Dreemurr", "Chara", "Alphys", "Muffet",
+  "Temmie", "Annoying Dog", "Grillby", "Burgerpants",
+  "Badeline", "Theo Celeste", "Alice Angel", "Boris the Wolf",
+  "Golden Freddy", "Springtrap", "Mangle", "Balloon Boy", "Vanny",
+  "Glamrock Freddy", "Roxanne Wolf", "Montgomery Gator", "Circus Baby",
+  "Michael Afton", "William Afton", "Huggy Wuggy", "Kissy Missy",
+  "Mommy Long Legs", "Catnap", "Ragatha", "Jax", "Gangle", "Zooble", "Kinger",
+  "Caine", "SCP Foundation", "SCP-173", "SCP-096", "SCP-049", "SCP-682",
+  "SCP-999", "Skibidi Toilet",
+
+  // Baldur's Gate / Witcher / Cyberpunk
+  "Astarion", "Shadowheart", "Gale of Waterdeep", "Lae'zel", "Karlach",
+  "Wyll", "Halsin", "Jaheira", "Minsc", "Raphael Baldur's Gate", "Volo",
+  "Yennefer", "Ciri", "Triss Merigold", "Jaskier", "Vesemir", "Roach",
+  "Eskel", "Lambert", "Johnny Silverhand", "Jackie Welles", "Judy Alvarez",
+  "Panam Palmer", "David Martinez", "Adam Smasher",
+
+  // Genshin / Honkai / ZZZ / gacha
+  "Raiden Shogun", "Ganyu", "Xiao", "Kaedehara Kazuha", "Yae Miko",
+  "Kamisato Ayaka", "Albedo", "Diluc", "Jean Genshin", "Klee", "Venti",
+  "Childe", "Wanderer", "Alhaitham", "Cyno", "Tighnari", "Nilou",
+  "Neuvillette", "Arlecchino", "Clorinde", "Mualani", "Mavuika", "Yoimiya",
+  "Kokomi", "Arataki Itto", "Eula", "Shenhe", "Kaeya", "Lumine", "Aether",
+  "Kafka", "Blade", "Silver Wolf", "Stelle", "Himeko", "Welt Yang", "Bronya",
+  "Seele", "Jing Yuan", "Fu Xuan", "Ruan Mei", "Robin Honkai", "Sparkle",
+  "Jade", "Aventurine", "Topaz", "Castorice", "Herta", "Pom-Pom", "Dr. Ratio",
+  "Black Swan", "Jingliu", "Luocha", "Sampo", "Qingque", "Yanqing", "Asta",
+  "Serval", "Pela", "Boothill", "Gallagher", "Fugue", "Tribbie", "Phainon",
+  "Aglaea", "Ellen Joe", "Zhu Yuan", "Nicole Demara", "Anby Demara",
+  "Billy Kid", "Burnice", "Lycaon", "Hoshimi Miyabi", "Jane Doe", "Bangboo",
+  "Amiya", "Texas Arknights", "Exusiai", "Jinhsi", "Changli", "Camellya",
+
+  // Fate / Uma Musume / misc franchise gacha
+  "Astolfo", "Nero Claudius", "Tamamo-no-Mae", "Jeanne d'Arc", "Cu Chulainn",
+  "Mordred Pendragon", "Scathach", "Okita Souji", "Ritsuka Fujimaru",
+  "Special Week", "Silence Suzuka", "Tokai Teio", "Mejiro McQueen",
+  "Oguri Cap", "Daiwa Scarlet", "Symboli Rudolf", "Maruzensky", "Haru Urara",
+  "Agnes Tachyon", "Manhattan Cafe", "Kitasan Black", "Narita Brian",
+  "Mihono Bourbon", "Air Groove", "El Condor Pasa", "Grass Wonder",
+  "Miho Nishizumi", "Darjeeling", "Katyusha", "Anchovy", "Maho Nishizumi",
+  "Shimakaze", "Belfast", "Laffey"
+]
